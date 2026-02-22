@@ -53,7 +53,7 @@ This is currently located in `res/text/unk_0360.json`:
     },
 ```
 
-<img width="256" height="192" alt="Screenshot showing new starter pokemon" src="https://github.com/user-attachments/assets/78401400-f9cc-4de6-a047-adda009c74d0" />
+<img width="509" height="383" alt="Image showing changing starter pokemon option" src="https://github.com/user-attachments/assets/36a30621-4553-454a-849a-c5fda835fb48" />
 
 
 ## Changing the rival's Pokemon
