@@ -137,7 +137,7 @@ Next, we'll modify the common script that gets called when a repel wears off. We
 
 ```diff
 _138C:
-    PlayFanfare SEQ_SE_CONFIRM
+    PlaySE SEQ_SE_CONFIRM
     LockAll
 +   CheckItem VAR_LAST_USED_REPEL, 1, VAR_RESULT
 +   GoToIfEq VAR_RESULT, TRUE, CommonScript_UseRepelPrompt
@@ -157,7 +157,7 @@ _138C:
 +
 + CommonScript_UseRepel:
 +   CloseMessage
-+   PlayFanfare SEQ_SE_DP_CARD2
++   PlaySE SEQ_SE_DP_CARD2
 +   SetRepelSteps VAR_LAST_USED_REPEL
 +   RemoveItem VAR_LAST_USED_REPEL, 1, VAR_RESULT
 +   BufferPlayerName 0
