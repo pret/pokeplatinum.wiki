@@ -67,7 +67,7 @@ u16 Item_TMHMForMove(u16 move)
 {
     for (int i = 0; i < NELEMS(sTMHMMoves); i++) {
         if (move == sTMHMMoves[i]) {
-            return (i + 1);
+            return i;
         }
     }
     return 0xFFFF; // failed to find a TM associated with the move passed in
