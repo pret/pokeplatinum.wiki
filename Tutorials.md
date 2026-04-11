@@ -40,5 +40,6 @@ Tutorials may use diff syntax to show edits:
 |[Nature Stat Colors In Summary Screen](https://github.com/pret/pokeplatinum/wiki/Tutorial:-Nature-Stat-Colors-in-Summary-Screen)|
 |[Show EVs and IVs in Summary Screeen](https://github.com/pret/pokeplatinum/wiki/Tutorial:-Show-EVs-and-IVs-in-Summary-Screen)|
 |[Toggle Auto Run with B](https://github.com/pret/pokeplatinum/wiki/Tutorial:-Toggle-Auto-Run-with-B)|
+|[Use HMs Without Teaching The Move](https://github.com/pret/pokeplatinum/wiki/Tutorial:-Use-HMs-Without-Teaching-The-Move)|
 
 [⬆️ Back to the top](#list)
