@@ -239,21 +239,7 @@ Notice how all that changes is that ``FindPartySlotWithMove`` is replaced with o
 
 Since our script command returns the slot of the Pokémon into the second argument, ``VAR_0x8004``, we can remove some extra lines in red that find the slot again. I recommend keeping it set to ``VAR_0x8004`` when you use ``CheckTMHMMoveCompatibility`` since many of the usages of ``ScrCmd_0C5`` already use ``VAR_0x8004`` -- it will make your life a little easier. 
 
-IMPORTANT: for the menu-use scripts, such as Defog and Flash, the code returns the Pokémon slot to ``VAR_0x8000``, and thus you will see ``ScrCmd_0C5 VAR_0x8000`` in those scripts instead. Simply including ``CheckTMHMMoveCompatibility MOVE_CUT, VAR_0x8004, VAR_RESULT`` in those scripts and then updating ``ScrCmd_0C5 VAR_0x8000`` to ``ScrCmd_0C5 VAR_0x8004`` will allow you to ignore the code elsewhere and just continue to use our new implementation, despite the redundancy in checking for the slot again. An example of what I mean:
-
-```diff
-
-FieldMoves_UseDefogFromMenu:
-    LockAll
--   BufferPartyMonNickname 0, VAR_0x8000
-+   CheckTMHMCompatibility MOVE_DEFOG, VAR_0x8004, VAR_RESULT
-+   BufferPartyMonNickname 0, VAR_0x8004
-    Message FieldMoves_Text_PokemonUsedDefog
-    CloseMessage
--   ScrCmd_0C5 VAR_0x8000
-+   ScrCmd_0C5 VAR_0x8004
-    Defog 1
-```
+IMPORTANT: for the menu-use-only HMs, such as Defog and Flash, the code returns the Pokémon slot to ``VAR_0x8000``, and thus you will see ``ScrCmd_0C5 VAR_0x8000`` in those scripts instead. Do not touch these.
 
 # Need More Help?
 
