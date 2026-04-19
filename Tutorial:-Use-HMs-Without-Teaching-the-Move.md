@@ -118,7 +118,7 @@ static u8 GetContextMenuEntriesForPartyMon(PartyMenuApplication *application, u8
     count++;
 
 +     // TMs to include if the pokemon can learn them
-+     u16 tmsToInclude[] = {ITEM_HM02, ITEM_TM70, ITEM_TM28}; // fly, flash, dig
++     u16 tmsToInclude[] = {ITEM_HM02, ITEM_TM70, ITEM_TM28, ITEM_HM05}; // fly, flash, dig, defog
 + 
 +     // Moves to include only if the pokemon knows them
 +     u16 movesIncludedIfLearned[] = {MOVE_SWEET_SCENT, MOVE_SOFTBOILED, MOVE_CHATTER, MOVE_TELEPORT};
