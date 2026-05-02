@@ -531,7 +531,7 @@ int PokedexGraphics_GetAnimIDfromType(int monType)
 -   }
 
 -   return animID;
-    return monType + 1;
++   return monType + 1;
 }
 
 As part of this, we've also moved the yellow background sprite to index 0, so we should update the value of `POKEDEX_TYPE_ICON_BACKGROUND_BOX_CELL`. This value should be in two files: `src/applications/pokedex/infomain.c` and `src/applications/pokedex/infomain_foreign.c`:
