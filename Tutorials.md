@@ -32,6 +32,7 @@ Tutorials may use diff syntax to show edits:
 |Title|
 |---|
 |[Add Repel Reuse Prompt](https://github.com/pret/pokeplatinum/wiki/Tutorial:-Add-Repel-Reuse-Prompt)|
+|[Adding Fairy Type](https://github.com/pret/pokeplatinum/wiki/Tutorial:-Adding-Fairy-Type)|
 |[Allow Deleting HM Moves](https://github.com/pret/pokeplatinum/wiki/Tutorial:-Allow-Deleting-HM-Moves)|
 |[Changing Default Options](https://github.com/pret/pokeplatinum/wiki/Tutorial:-Changing-Default-Options)|
 |[Changing Starter Pokemon](https://github.com/pret/pokeplatinum/wiki/Tutorial:-Changing-Starter-Pokemon)|
