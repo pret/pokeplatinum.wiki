@@ -219,3 +219,5 @@ Head over to `res\trainers\classes\rival` and paste your mugshot and banner file
 [mugshot_cell.json](https://github.com/user-attachments/files/31280356/mugshot_cell.json)
 
 Your rival should now have their own VS screen before battle, enjoy!
+
+<img width="512" height="384" alt="image" src="https://github.com/user-attachments/assets/157f7c15-4684-48e9-aacb-eefefbcffcec" />
