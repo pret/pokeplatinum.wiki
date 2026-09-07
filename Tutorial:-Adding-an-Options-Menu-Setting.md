@@ -448,9 +448,7 @@ The old navigation also wrapped over seven entries. The current implementation r
 +        menuData->cursor = (menuData->cursor + 1) % MAX_ENTRIES;
 +        if (menuData->cursor == 0) {
 +            menuData->entryListOffset = 0;
-+        } else if (menuDa
-<img width="455" height="346" alt="image" src="https://github.com/user-attachments/assets/8af0927e-6c0e-4fad-82f6-a68e37155dc7" />
-ta->cursor >= menuData->entryListOffset + VISIBLE_ENTRY_COUNT) {
++        } else if (menuData->cursor >= menuData->entryListOffset + VISIBLE_ENTRY_COUNT) {
 +            menuData->entryListOffset++;
 +        }
 
