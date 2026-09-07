@@ -458,23 +458,6 @@ ta->cursor >= menuData->entryListOffset + VISIBLE_ENTRY_COUNT) {
 +            -((menuData->cursor - EntryListOffset(menuData)) * SINGLE_ENTRY_HEIGHT + FIRST_ENTRY_OFFSET));
 ```
 
-## Read the Saved Value Elsewhere
-
-Inside the menu, the temporary selection is `menuData->entries.gaugeUpdate.selected`. Other files must use the saved `Options` object through `Options_GaugeUpdate()`:
-
-```c
-#include "game_options.h"
-#include "save_player.h"
-
-Options *options = SaveData_GetOptions(saveData);
-
-if (Options_GaugeUpdate(options) == OPTIONS_GAUGE_INSTANT) {
-    // Update the gauge immediately.
-} else {
-    // Use normal gauge behavior.
-}
-```
-
 If the function already receives an `Options *`, use it directly. Do not access `menuData` from another source file; `OptionsMenuData` is private to the menu application.
 
 <img width="455" height="346" alt="Screenshot From 2026-09-08 01-15-01" src="https://github.com/user-attachments/assets/2cf6fd6e-17d6-4525-944f-9a3bf7edd49c" />
