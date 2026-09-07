@@ -1,3 +1,5 @@
+Checkout [#db7bd1c](https://github.com/monakaibrahim-cmyk/pokeplatinum/commit/db7bd1c49553b9c0b1f0dfb399dbef51101379da)
+
 This guide adds `gaugeUpdate` setting as the example. A setting has four parts:
 
 1. Stored values and constants.
