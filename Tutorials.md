@@ -42,6 +42,6 @@ Tutorials may use diff syntax to show edits:
 |[Show EVs and IVs in Summary Screeen](https://github.com/pret/pokeplatinum/wiki/Tutorial:-Show-EVs-and-IVs-in-Summary-Screen)|
 |[Toggle Auto Run with B](https://github.com/pret/pokeplatinum/wiki/Tutorial:-Toggle-Auto-Run-with-B)|
 |[Use HMs Without Teaching The Move](https://github.com/pret/pokeplatinum/wiki/Tutorial:-Use-HMs-Without-Teaching-The-Move)|
-|[Framerate Unlock,30 FPS -> 60-FPS](https://github.com/pret/pokeplatinum/wiki/Tutorial:--Framerate-Unlock,-30-FPS-%E2%80%90--60-FPS)|
+|[Framerate Unlock, 30 FPS -> 60-FPS](https://github.com/pret/pokeplatinum/wiki/Tutorial:--Framerate-Unlock,-30-FPS-%E2%80%90--60-FPS)|
 
 [⬆️ Back to the top](#list)
