@@ -17,9 +17,10 @@ if (!gSystem.frameCounter) {
 }
 ```
 
-Why It Works
+## Why It Works
 The Nintendo DS refreshes at ~60 VBlanks per second. Because each loop iteration consumed two VBlanks, game logic only ran 30 times per second.
 With the extra wait removed, every iteration syncs to a single VBlank — so game logic now runs at the full 60 FPS.
-Notes
+
+## Notes
 - Screen fades and animations tuned to the old 30 FPS loop now play twice as fast (same behavior as the binary hex patch).
 - RNG seeds and timers based on gSystem.vblankCounter are unaffected — its rate stays at ~60/sec.
