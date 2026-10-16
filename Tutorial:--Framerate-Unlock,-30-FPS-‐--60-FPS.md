@@ -10,11 +10,16 @@ The main game loop was waiting on VBlank **twice** per iteration: once inside th
 
 This block was **removed**:
 
-```c
-if (!gSystem.frameCounter) {
-    OS_WaitIrq(TRUE, OS_IE_V_BLANK);
-    gSystem.vblankCounter++;
-}
+```diff
+         RunApplication();
+         SysTaskManager_ExecuteTasks(gSystem.mainTaskMgr);
+         SysTaskManager_ExecuteTasks(gSystem.printTaskMgr);
+-
+-        if (!gSystem.frameCounter) {
+-            OS_WaitIrq(TRUE, OS_IE_V_BLANK);
+-            gSystem.vblankCounter++;
+-        }
+     }
 ```
 
 ## Why It Works
