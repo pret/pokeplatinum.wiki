@@ -1,4 +1,5 @@
-Pokémon Platinum originally locks game logic to **30 FPS**. This change unlocks it to run at **60 FPS**.
+# Pokémon Platinum originally locks game logic to **30 FPS**. This change unlocks it to run at **60 FPS**.
+*Author: Eaas*
 
 ## File Changed
 
